@@ -336,7 +336,7 @@ ai:
   # LiteLLM 使用 zai/ 前缀调用 Zhipu AI 模型
   # 其他可用: zai/glm-4.5, zai/glm-4-plus, zai/glm-4-air, zai/glm-4-flash
 
-  api_key: "6e6fba8486134aacaa3ba268ae35ef48.PmD75e4wdeJMG6sf"                       # ⚠️ 建议使用环境变量 AI_API_KEY
+  api_key: ""                       # ⚠️ 建议使用环境变量 AI_API_KEY
 
   api_base: ""  # 留空使用默认端点，或填自定义端点
                                     # 示例: https://api.openai.com/v1（自建代理或兼容接口）
